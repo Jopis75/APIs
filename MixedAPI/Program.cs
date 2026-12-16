@@ -15,6 +15,10 @@ namespace MixedAPI
 
             var app = builder.Build();
 
+            // Minimal API
+            app.MapGet("/ping", () => "pong");
+            app.MapGet("/minimal/test", () => new { message = "Minimal API" });
+
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
             {

@@ -15,6 +15,9 @@ namespace APIs
 
             var app = builder.Build();
 
+            app.MapGet("/hello", () => "Hej från Minimal API!");
+            app.MapGet("/hello/{name}", (string name) => $"Hej {name}!");
+
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
             {
