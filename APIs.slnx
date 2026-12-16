@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="APIs/MinimalAPI.csproj" />
+  <Project Path="ControllerBasedWebAPI/ControllerBasedWebAPI.csproj" />
+</Solution>
