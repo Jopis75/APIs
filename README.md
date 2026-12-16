@@ -1,0 +1,5 @@
+• Minimal API: "Enkelhet först – bra för start och demos"
+• Controllers: "Struktur först – bra för stora projekt"
+• Blandat: "Flexibilitet – väx med projektet"
+• gRPC: "Prestanda först – interna tjänster"
+• SignalR: "Realtid – server-push och live-data"
