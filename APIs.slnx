@@ -3,4 +3,5 @@
   <Project Path="ControllerBasedWebAPI/ControllerBasedWebAPI.csproj" />
   <Project Path="GrpcGreeter/GrpcGreeter.csproj" />
   <Project Path="MixedAPI/MixedAPI.csproj" />
+  <Project Path="SignalRChat/SignalRChat.csproj" />
 </Solution>
